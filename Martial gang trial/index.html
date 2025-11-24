@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Martial Gang Combat</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600&display=swap');
+
+    body { margin:0; font-family:'Inter',sans-serif; background:#000; color:#fff; }
+
+    /* Hero */
+    .hero { 
+      background: url('https://images.unsplash.com/photo-1607968565042-2f2c9b54b5a0?q=80&w=1200') center/cover no-repeat; 
+      height:80vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; position:relative; 
+    }
+    .hero::after { content: ''; position:absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.6); }
+    .hero h1 { position: relative; font-family:'Anton',sans-serif; font-size:4rem; color:red; margin:0; text-transform:uppercase; letter-spacing:3px; text-shadow: 10px #ff0000, 0 0 20px #ff0000; }
+    .hero p { position: relative; font-size:1.3rem; font-weight:300; text-shadow:0 0 5px #ff0000; }
+
+    /* Navbar */
+    nav { display:flex; justify-content:center; gap:30px; padding:15px 0; background:#000; border-bottom:1px solid #333; position:sticky; top:0; z-index:10; flex-wrap:wrap; }
+    nav a { color:white; text-decoration:none; font-weight:bold; font-size:1.1rem; transition:0.3s; }
+    nav a:hover { color:red; transform:scale(1.2); }
+
+    /* Sections */
+    section { padding:60px 20px; max-width:1200px; margin:auto; }
+    h2 { color:red; font-family:'Anton',sans-serif; font-size:2.5rem; border-left:8px solid red; padding-left:15px; text-transform:uppercase; }
+
+    /* Cards */
+    .event-card, .next-event-card, .news-card, .fighter-card, .coach-card, .schedule-card { 
+      background:#111; padding:25px; margin-top:20px; border:2px solid red; border-radius:15px; box-shadow:0 0 20px rgba(255,0,0,0.3); transition:0.3s; 
+    }
+    .event-card:hover, .next-event-card:hover, .news-card:hover, .fighter-card:hover, .coach-card:hover, .schedule-card:hover { 
+      transform:scale(1.05); box-shadow:0 0 40px rgba(255,0,0,0.7); 
+    }
+
+    /* Grid */
+    .coaches, .fighters, .news-cards, .schedules { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin-top:30px; }
+
+    /* Imágenes verticales */
+    .coach-card img, .fighter-card img, .news-card img { 
+      width: auto;          
+      max-width:100%;       
+      height:250px;         
+      object-fit: contain;  
+      border-radius:10px; 
+      margin-bottom:15px; 
+    }
+
+    .news-card a { display:block; text-align:right; padding:10px; color:white; text-decoration:none; font-weight:bold; }
+
+    /* Form */
+    .contact-form { margin-top:20px; display:flex; flex-direction:column; gap:15px; }
+    .contact-form input, .contact-form textarea { padding:10px; border-radius:8px; border:none; font-size:1rem; }
+    .contact-form button { padding:10px; border-radius:8px; border:none; background-color:red; color:#fff; font-weight:bold; cursor:pointer; transition:0.3s; }
+    .contact-form button:hover { background-color:darkred; transform:scale(1.05); }
+
+    /* Footer */
+    footer { text-align:center; padding:25px; background:#111; border-top:3px solid red; margin-top:40px; font-size:0.9rem; }
+
+  </style>
+</head>
+<body>
+
+  <!-- Hero con Logo + Texto -->
+  <header class="hero" style="display:flex; flex-direction:column; align-items:center;">
+    <img src="imagenes/IMG_1004%202.jpg" alt="Martial Gang Logo" style="width:200px; margin-bottom:10px;">
+    <h1>Martial Gang Combat</h1>
+    <p>Kickboxing • MMA • Grappling • Boxeo</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#sobre">Sobre Nosotros</a>
+    <a href="#evento">Primer Evento</a>
+    <a href="#next-event">Próximo Evento</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#peleadores">Peleadores</a>
+    <a href="#escuela">Escuela</a>
+    <a href="#horarios">Horarios</a>
+    <a href="#coaches">Coaches</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Sobre Nosotros -->
+  <section id="sobre">
+    <h2>Sobre Nosotros</h2>
+    <p>Martial Gang es una organización dedicada a promover deportes de combate como kickboxing, MMA, grappling y boxeo. Creamos eventos intensos, competitivos y con energía pura para atletas y fanáticos.</p>
+  </section>
+
+  <!-- Primer Evento -->
+  <section id="evento">
+    <h2>Primer Evento</h2>
+    <div class="event-card">
+      <h3>🔥 Martial Gang Fight Night – Edición 1</h3>
+      <p><strong>Fecha:</strong> Noviembre 2025</p>
+      <p><strong>Lugar:</strong> Comayagua, HONDURAS</p>
+      <p>Una noche llena de peleas explosivas entre atletas de kickboxing, MMA, grappling y boxeo. Adrenalina pura.</p>
+    </div>
+  </section>
+
+  <!-- Próximo Evento -->
+  <section id="next-event">
+    <h2>Próximo Evento</h2>
+    <div class="next-event-card">
+      <h3>💥 Martial Gang Fight Night – Edición 2</h3>
+      <p><strong>Fecha:</strong> Febrero 2026</p>
+      <p><strong>Lugar:</strong> Comayagua, HONDURAS</p>
+      <p>El siguiente evento traerá peleas intensas y nuevos talentos en kickboxing, MMA, grappling y boxeo. ¡No te lo pierdas!</p>
+    </div>
+  </section>
+
+  <!-- Noticias -->
+  <section id="noticias">
+    <h2>Noticias Destacadas</h2>
+    <div class="news-cards">
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1603415526960-fcb77b9a5f06?q=80&w=400" alt="Noticia 1">
+        <h3>Nuestro primer evento</h3>
+        <p>Infórmate sobre nuestro último evento y vive cómo se desarrolló una noche llena de emociones en Comayagua.</p>
+        <a href="#">Ver más</a>
+      </div>
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0642?q=80&w=400" alt="Noticia 2">
+        <h3>Inscripciones abiertas</h3>
+        <p>Ya puedes registrarte para participar en los próximos eventos y torneos.</p>
+        <a href="#">Ver más</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Peleadores -->
+  <section id="peleadores">
+    <h2>Peleadores</h2>
+    <div class="fighters">
+      <div class="fighter-card">
+        <img src="https://images.unsplash.com/photo-1603415526960-fcb77b9a5f06?q=80&w=400" alt="Peleador 1">
+        <h3>José “El Fuego” Lopez</h3>
+        <p>Récord: 5‑1 | Estilo: Kickboxing</p>
+      </div>
+      <div class="fighter-card">
+        <img src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0642?q=80&w=400" alt="Peleador 2">
+        <h3>Ana “La Pantera” Soto</h3>
+        <p>Récord: 3‑0 | Estilo: Boxeo</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Escuela -->
+  <section id="escuela">
+    <h2>Escuela Martial Gang</h2>
+    <p>Martial Gang no solo organiza eventos, también es una escuela de aprendizaje de Kickboxing y MMA para todas las edades. Nuestros entrenadores certificados enseñan técnicas, defensa personal y acondicionamiento físico en un ambiente seguro y motivador.</p>
+    <div class="fighters">
+      <div class="fighter-card">
+        <img src="https://images.unsplash.com/photo-1603415526960-fcb77b9a5f06?q=80&w=400" alt="Clases Adultos">
+        <h3>Clases para Adultos</h3>
+        <p>Entrenamiento adaptado a todos los niveles.</p>
+      </div>
+      <div class="fighter-card">
+        <img src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0642?q=80&w=400" alt="Clases Niños">
+        <h3>Clases para Niños</h3>
+        <p>Clases seguras y divertidas para aprender defensa personal y disciplina.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section id="horarios">
+    <h2>Horarios de Clases</h2>
+    <div class="schedules">
+      <div class="schedule-card">
+        <h3>Lunes a Viernes</h3>
+        <p>Adultos: 18:00 - 20:00</p>
+        <p>Niños: 16:00 - 17:30</p>
+      </div>
+      <div class="schedule-card">
+        <h3>Sábado</h3>
+        <p>Adultos: 10:00 - 12:00</p>
+        <p>Niños: 09:00 - 10:30</p>
+      </div>
+      <div class="schedule-card">
+        <h3>Domingo</h3>
+        <p>Clases especiales y seminarios según programación</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coaches -->
+  <section id="coaches">
+    <h2>Coaches</h2>
+    <div class="coaches">
+      <div class="coach-card">
+        <img src="https://images.unsplash.com/photo-1603415526960-fcb77b9a5f06?q=80&w=400" alt="Coach 1">
+        <h3>Joseph Rivera</h3>
+        <p>Kickboxing & MMA</p>
+      </div>
+      <div class="coach-card">
+        <img src="imagenes/foto-fernando.jpg" alt="Fernando Gomez">
+        <h3>Fernando Gomez</h3>
+        <p>Kickboxing & MMA</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Para información, inscripciones o promociones, escribinos:</p>
+    <ul>
+      <li><strong>Email:</strong> contacto@martialgang.com</li>
+      <li><strong>Instagram:</strong> @mg.combat</li>
+       <li><strong>Teléfono:</strong> +504 3280-0573</li
+       >                                 +504 9761-1547</li
+    </ul>
+    <form class="contact-form" action="https://formspree.io/f/TU_ID_DE_FORMSPREE" method="POST">
+      <input type="text" name="nombre" placeholder="Nombre" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="mensaje" rows="4" placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>© 2025 Martial Gang – Todos los derechos reservados</footer>
+
+</body>
+</html>
